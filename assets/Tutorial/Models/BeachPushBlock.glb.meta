@@ -1,0 +1,177 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "73401bee-7a8e-4081-b5dc-385ace865537",
+  "files": [],
+  "subMetas": {
+    "651bd": {
+      "importer": "gltf-mesh",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@651bd",
+      "displayName": "",
+      "id": "651bd",
+      "name": "BeachPushBlock.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5d1a3": {
+      "importer": "gltf-embeded-image",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@5d1a3",
+      "displayName": "",
+      "id": "5d1a3",
+      "name": "BeachPushCounter.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "73401bee-7a8e-4081-b5dc-385ace865537@5d1a3"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "02086": {
+      "importer": "gltf-material",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@02086",
+      "displayName": "",
+      "id": "02086",
+      "name": "BeachPushCounter.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "01151": {
+      "importer": "gltf-material",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@01151",
+      "displayName": "",
+      "id": "01151",
+      "name": "Block trim.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c1e2a": {
+      "importer": "gltf-material",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@c1e2a",
+      "displayName": "",
+      "id": "c1e2a",
+      "name": "Block armor.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "447e8": {
+      "importer": "gltf-scene",
+      "uuid": "73401bee-7a8e-4081-b5dc-385ace865537@447e8",
+      "displayName": "",
+      "id": "447e8",
+      "name": "BeachPushBlock.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "BeachPushCounter",
+        "uri": "73401bee-7a8e-4081-b5dc-385ace865537@5d1a3"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "73401bee-7a8e-4081-b5dc-385ace865537@651bd"
+      ],
+      "skeletons": [],
+      "textures": [
+        "73401bee-7a8e-4081-b5dc-385ace865537@e39f7"
+      ],
+      "materials": [
+        "73401bee-7a8e-4081-b5dc-385ace865537@02086",
+        "73401bee-7a8e-4081-b5dc-385ace865537@01151",
+        "73401bee-7a8e-4081-b5dc-385ace865537@c1e2a"
+      ],
+      "scenes": [
+        "73401bee-7a8e-4081-b5dc-385ace865537@447e8"
+      ]
+    }
+  }
+}

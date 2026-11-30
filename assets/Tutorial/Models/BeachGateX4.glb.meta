@@ -1,0 +1,390 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "6f312dcd-0d10-44df-a547-2e5282227885",
+  "files": [
+    "__original-animation-0.bin"
+  ],
+  "subMetas": {
+    "dae11": {
+      "importer": "gltf-mesh",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@dae11",
+      "displayName": "",
+      "id": "dae11",
+      "name": "Middle-0.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 52
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4098d": {
+      "importer": "gltf-mesh",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@4098d",
+      "displayName": "",
+      "id": "4098d",
+      "name": "Column-1.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 166
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8acd": {
+      "importer": "gltf-mesh",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@f8acd",
+      "displayName": "",
+      "id": "f8acd",
+      "name": "Column-2.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 166
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b8112": {
+      "importer": "gltf-mesh",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@b8112",
+      "displayName": "",
+      "id": "b8112",
+      "name": "Wall-3.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b431b": {
+      "importer": "gltf-mesh",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@b431b",
+      "displayName": "",
+      "id": "b431b",
+      "name": "Multiplier-4.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da22e": {
+      "importer": "gltf-animation",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@da22e",
+      "displayName": "",
+      "id": "da22e",
+      "name": "GateMultiply.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.18333333730697632
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f6be0": {
+      "importer": "gltf-embeded-image",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@f6be0",
+      "displayName": "",
+      "id": "f6be0",
+      "name": "GatesTexture.png.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "987c6": {
+      "importer": "gltf-embeded-image",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@987c6",
+      "displayName": "",
+      "id": "987c6",
+      "name": "Gradient2.png.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "9531d": {
+      "importer": "gltf-embeded-image",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@9531d",
+      "displayName": "",
+      "id": "9531d",
+      "name": "Multiplier.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "c114d": {
+      "importer": "texture",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@c114d",
+      "displayName": "",
+      "id": "c114d",
+      "name": "GatesTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "6f312dcd-0d10-44df-a547-2e5282227885@f6be0"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e3eb": {
+      "importer": "texture",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@1e3eb",
+      "displayName": "",
+      "id": "1e3eb",
+      "name": "Gradient2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "6f312dcd-0d10-44df-a547-2e5282227885@987c6"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "6f312dcd-0d10-44df-a547-2e5282227885@9531d"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e6365": {
+      "importer": "gltf-material",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@e6365",
+      "displayName": "",
+      "id": "e6365",
+      "name": "Gates_MAT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ca7bc": {
+      "importer": "gltf-material",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@ca7bc",
+      "displayName": "",
+      "id": "ca7bc",
+      "name": "GatePortal_Blue_MAT.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5f97": {
+      "importer": "gltf-material",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@a5f97",
+      "displayName": "",
+      "id": "a5f97",
+      "name": "Multiplier.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "260ef": {
+      "importer": "gltf-scene",
+      "uuid": "6f312dcd-0d10-44df-a547-2e5282227885@260ef",
+      "displayName": "",
+      "id": "260ef",
+      "name": "BeachGateX4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "GatesTexture.png",
+        "uri": "6f312dcd-0d10-44df-a547-2e5282227885@f6be0"
+      },
+      {
+        "name": "Gradient2.png",
+        "uri": "6f312dcd-0d10-44df-a547-2e5282227885@987c6"
+      },
+      {
+        "name": "Multiplier",
+        "uri": "6f312dcd-0d10-44df-a547-2e5282227885@9531d"
+      }
+    ],
+    "animationImportSettings": [
+      {
+        "name": "GateMultiply",
+        "duration": 0.18333333730697632,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "GateMultiply",
+            "from": 0,
+            "to": 0.18333333730697632,
+            "wrapMode": 2,
+            "previousId": "da22e"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "6f312dcd-0d10-44df-a547-2e5282227885@dae11",
+        "6f312dcd-0d10-44df-a547-2e5282227885@4098d",
+        "6f312dcd-0d10-44df-a547-2e5282227885@f8acd",
+        "6f312dcd-0d10-44df-a547-2e5282227885@b8112",
+        "6f312dcd-0d10-44df-a547-2e5282227885@b431b"
+      ],
+      "skeletons": [],
+      "textures": [
+        "6f312dcd-0d10-44df-a547-2e5282227885@c114d",
+        "6f312dcd-0d10-44df-a547-2e5282227885@1e3eb",
+        "6f312dcd-0d10-44df-a547-2e5282227885@e39f7"
+      ],
+      "materials": [
+        "6f312dcd-0d10-44df-a547-2e5282227885@e6365",
+        "6f312dcd-0d10-44df-a547-2e5282227885@ca7bc",
+        "6f312dcd-0d10-44df-a547-2e5282227885@a5f97"
+      ],
+      "scenes": [
+        "6f312dcd-0d10-44df-a547-2e5282227885@260ef"
+      ]
+    }
+  }
+}

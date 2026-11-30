@@ -1,0 +1,511 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08",
+  "files": [],
+  "subMetas": {
+    "56836": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@56836",
+      "displayName": "",
+      "id": "56836",
+      "name": "Beach rocks.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65753": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@65753",
+      "displayName": "",
+      "id": "65753",
+      "name": "Steel.material",
+      "userData": {
+        "gltfIndex": 13
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2911d": {
+      "importer": "gltf-mesh",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@2911d",
+      "displayName": "",
+      "id": "2911d",
+      "name": "BeachIsland.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4a4e8": {
+      "importer": "gltf-embeded-image",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4a4e8",
+      "displayName": "",
+      "id": "4a4e8",
+      "name": "Lagoon.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "02373": {
+      "importer": "gltf-embeded-image",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@02373",
+      "displayName": "",
+      "id": "02373",
+      "name": "Beach sand.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "025ac": {
+      "importer": "gltf-embeded-image",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@025ac",
+      "displayName": "",
+      "id": "025ac",
+      "name": "Beach rocks.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4a4e8"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@02373"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@025ac"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5fd7e": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5fd7e",
+      "displayName": "",
+      "id": "5fd7e",
+      "name": "Lagoon.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4c291": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4c291",
+      "displayName": "",
+      "id": "4c291",
+      "name": "Sea foam.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "77bc6": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@77bc6",
+      "displayName": "",
+      "id": "77bc6",
+      "name": "Beach sand.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "978c9": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@978c9",
+      "displayName": "",
+      "id": "978c9",
+      "name": "Wet sand.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5b63e": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5b63e",
+      "displayName": "",
+      "id": "5b63e",
+      "name": "Palm trunk.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "94b06": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@94b06",
+      "displayName": "",
+      "id": "94b06",
+      "name": "Palm leaves.material",
+      "userData": {
+        "gltfIndex": 6
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "403ad": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@403ad",
+      "displayName": "",
+      "id": "403ad",
+      "name": "Palm tips.material",
+      "userData": {
+        "gltfIndex": 7
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6563c": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@6563c",
+      "displayName": "",
+      "id": "6563c",
+      "name": "Coral.material",
+      "userData": {
+        "gltfIndex": 8
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de4ab": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@de4ab",
+      "displayName": "",
+      "id": "de4ab",
+      "name": "Sea lavender.material",
+      "userData": {
+        "gltfIndex": 9
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d6696": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@d6696",
+      "displayName": "",
+      "id": "d6696",
+      "name": "Sand shade.material",
+      "userData": {
+        "gltfIndex": 10
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4691f": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4691f",
+      "displayName": "",
+      "id": "4691f",
+      "name": "Sandstone.material",
+      "userData": {
+        "gltfIndex": 11
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fa4e2": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@fa4e2",
+      "displayName": "",
+      "id": "fa4e2",
+      "name": "Divider caps.material",
+      "userData": {
+        "gltfIndex": 12
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5693b": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5693b",
+      "displayName": "",
+      "id": "5693b",
+      "name": "Fort red.material",
+      "userData": {
+        "gltfIndex": 14
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "23ad6": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@23ad6",
+      "displayName": "",
+      "id": "23ad6",
+      "name": "Fort trim.material",
+      "userData": {
+        "gltfIndex": 15
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1a4b": {
+      "importer": "gltf-material",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@e1a4b",
+      "displayName": "",
+      "id": "e1a4b",
+      "name": "Gun track.material",
+      "userData": {
+        "gltfIndex": 16
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "795ef": {
+      "importer": "gltf-scene",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@795ef",
+      "displayName": "",
+      "id": "795ef",
+      "name": "BeachIsland.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Lagoon",
+        "uri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4a4e8"
+      },
+      {
+        "name": "Beach sand",
+        "uri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@02373"
+      },
+      {
+        "name": "Beach rocks",
+        "uri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@025ac"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@2911d"
+      ],
+      "skeletons": [],
+      "textures": [
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@3effa",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@221a5",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@0089c"
+      ],
+      "materials": [
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5fd7e",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4c291",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@77bc6",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@978c9",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@56836",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5b63e",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@94b06",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@403ad",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@6563c",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@de4ab",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@d6696",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@4691f",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@fa4e2",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@65753",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5693b",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@23ad6",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@e1a4b"
+      ],
+      "scenes": [
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@795ef"
+      ]
+    }
+  }
+}

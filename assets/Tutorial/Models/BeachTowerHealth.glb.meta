@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a",
+  "files": [],
+  "subMetas": {
+    "65338": {
+      "importer": "gltf-mesh",
+      "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a@65338",
+      "displayName": "",
+      "id": "65338",
+      "name": "BeachTowerHealth.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46d57": {
+      "importer": "gltf-embeded-image",
+      "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a@46d57",
+      "displayName": "",
+      "id": "46d57",
+      "name": "Tower health.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "b599b06b-03c9-436d-8f5e-054c79cd340a@46d57"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a71a4": {
+      "importer": "gltf-material",
+      "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a@a71a4",
+      "displayName": "",
+      "id": "a71a4",
+      "name": "Tower health.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8ddcd": {
+      "importer": "gltf-scene",
+      "uuid": "b599b06b-03c9-436d-8f5e-054c79cd340a@8ddcd",
+      "displayName": "",
+      "id": "8ddcd",
+      "name": "BeachTowerHealth.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Tower health",
+        "uri": "b599b06b-03c9-436d-8f5e-054c79cd340a@46d57"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b599b06b-03c9-436d-8f5e-054c79cd340a@65338"
+      ],
+      "skeletons": [],
+      "textures": [
+        "b599b06b-03c9-436d-8f5e-054c79cd340a@e39f7"
+      ],
+      "materials": [
+        "b599b06b-03c9-436d-8f5e-054c79cd340a@a71a4"
+      ],
+      "scenes": [
+        "b599b06b-03c9-436d-8f5e-054c79cd340a@8ddcd"
+      ]
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "17f05067-ce53-4961-a72f-161017781dc6",
+  "files": [],
+  "subMetas": {
+    "c5b8b": {
+      "importer": "gltf-mesh",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@c5b8b",
+      "displayName": "",
+      "id": "c5b8b",
+      "name": "3D_EnemyBase_NEW.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1469
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 5
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "72d3f": {
+      "importer": "gltf-material",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@72d3f",
+      "displayName": "",
+      "id": "72d3f",
+      "name": "3D_EnemyBase.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f8ccb": {
+      "importer": "gltf-material",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@f8ccb",
+      "displayName": "",
+      "id": "f8ccb",
+      "name": "_TeamColor.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "05ed5": {
+      "importer": "gltf-material",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@05ed5",
+      "displayName": "",
+      "id": "05ed5",
+      "name": "_Color0.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2b57a": {
+      "importer": "gltf-material",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@2b57a",
+      "displayName": "",
+      "id": "2b57a",
+      "name": "_Color1.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "126d2": {
+      "importer": "gltf-scene",
+      "uuid": "17f05067-ce53-4961-a72f-161017781dc6@126d2",
+      "displayName": "",
+      "id": "126d2",
+      "name": "EnemyTower.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "17f05067-ce53-4961-a72f-161017781dc6@c5b8b"
+      ],
+      "skeletons": [
+        "17f05067-ce53-4961-a72f-161017781dc6@438fe"
+      ],
+      "textures": [],
+      "materials": [
+        "17f05067-ce53-4961-a72f-161017781dc6@72d3f",
+        "17f05067-ce53-4961-a72f-161017781dc6@f8ccb",
+        "17f05067-ce53-4961-a72f-161017781dc6@05ed5",
+        "17f05067-ce53-4961-a72f-161017781dc6@2b57a"
+      ],
+      "scenes": [
+        "17f05067-ce53-4961-a72f-161017781dc6@126d2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "ba201173-2923-4cda-a70f-1d840a374d66",
+  "files": [
+    "__original-animation-0.bin"
+  ],
+  "subMetas": {
+    "29867": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@29867",
+      "displayName": "",
+      "id": "29867",
+      "name": "_PlasticColor02.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "30732": {
+      "importer": "gltf-skeleton",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@30732",
+      "displayName": "",
+      "id": "30732",
+      "name": "UnnamedSkeleton-0.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 10
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "74480": {
+      "importer": "gltf-mesh",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@74480",
+      "displayName": "",
+      "id": "74480",
+      "name": "3D_CannonSimple_MESH.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 7295
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "98888": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@98888",
+      "displayName": "",
+      "id": "98888",
+      "name": "CannonShadow_Variant.png.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "af1e4": {
+      "importer": "gltf-mesh",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@af1e4",
+      "displayName": "",
+      "id": "af1e4",
+      "name": "ShadowPlane.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "110fb": {
+      "importer": "gltf-animation",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@110fb",
+      "displayName": "",
+      "id": "110fb",
+      "name": "PVP Cannon - Single Shot - Shoot Mob.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "f1394": {
+      "importer": "gltf-skeleton",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@f1394",
+      "displayName": "",
+      "id": "f1394",
+      "name": "UnnamedSkeleton-1.skeleton",
+      "userData": {
+        "gltfIndex": 1,
+        "jointsLength": 10
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "64f7e": {
+      "importer": "texture",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@64f7e",
+      "displayName": "",
+      "id": "64f7e",
+      "name": "CannonShadow_Variant.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ba201173-2923-4cda-a70f-1d840a374d66@98888"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "637e5": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@637e5",
+      "displayName": "",
+      "id": "637e5",
+      "name": "3D_CannonRival_MAT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ee9de": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@ee9de",
+      "displayName": "",
+      "id": "ee9de",
+      "name": "ShadowMat_Variant.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2fddf": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@2fddf",
+      "displayName": "",
+      "id": "2fddf",
+      "name": "_PlasticColor03.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d91f": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@2d91f",
+      "displayName": "",
+      "id": "2d91f",
+      "name": "_PlasticColor01.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bddbc": {
+      "importer": "gltf-scene",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@bddbc",
+      "displayName": "",
+      "id": "bddbc",
+      "name": "Cannon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "CannonShadow_Variant.png",
+        "uri": "ba201173-2923-4cda-a70f-1d840a374d66@98888"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ba201173-2923-4cda-a70f-1d840a374d66@74480",
+        "ba201173-2923-4cda-a70f-1d840a374d66@af1e4"
+      ],
+      "skeletons": [
+        "ba201173-2923-4cda-a70f-1d840a374d66@30732",
+        "ba201173-2923-4cda-a70f-1d840a374d66@f1394"
+      ],
+      "textures": [
+        "ba201173-2923-4cda-a70f-1d840a374d66@64f7e"
+      ],
+      "materials": [
+        "ba201173-2923-4cda-a70f-1d840a374d66@637e5",
+        "ba201173-2923-4cda-a70f-1d840a374d66@ee9de",
+        "ba201173-2923-4cda-a70f-1d840a374d66@2fddf",
+        "ba201173-2923-4cda-a70f-1d840a374d66@29867",
+        "ba201173-2923-4cda-a70f-1d840a374d66@2d91f"
+      ],
+      "scenes": [
+        "ba201173-2923-4cda-a70f-1d840a374d66@bddbc"
+      ]
+    },
+    "animationImportSettings": [
+      {
+        "name": "PVP Cannon - Single Shot - Shoot Mob",
+        "duration": 0.5,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "PVP Cannon - Single Shot - Shoot Mob",
+            "from": 0,
+            "to": 0.5,
+            "wrapMode": 2,
+            "previousId": "110fb"
+          }
+        ]
+      }
+    ]
+  }
+}
