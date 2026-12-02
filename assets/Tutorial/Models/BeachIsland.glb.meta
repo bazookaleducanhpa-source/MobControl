@@ -115,6 +115,26 @@
       ],
       "subMetas": {}
     },
+    "e4e84": {
+      "importer": "gltf-embeded-image",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@e4e84",
+      "displayName": "",
+      "id": "e4e84",
+      "name": "Beach sand normal.image",
+      "userData": {
+        "gltfIndex": 3,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
     "3effa": {
       "importer": "texture",
       "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@3effa",
@@ -176,6 +196,29 @@
         "anisotropy": 0,
         "isUuid": true,
         "imageUuidOrDatabaseUri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@025ac"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b633": {
+      "importer": "texture",
+      "uuid": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@9b633",
+      "displayName": "",
+      "id": "9b633",
+      "name": "UnnamedTexture-3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@e4e84"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -454,6 +497,10 @@
       {
         "name": "Beach rocks",
         "uri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@025ac"
+      },
+      {
+        "name": "Beach sand normal",
+        "uri": "85cde046-ecc6-4db0-a849-5e8ab43f4b08@e4e84"
       }
     ],
     "lods": {
@@ -482,7 +529,8 @@
       "textures": [
         "85cde046-ecc6-4db0-a849-5e8ab43f4b08@3effa",
         "85cde046-ecc6-4db0-a849-5e8ab43f4b08@221a5",
-        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@0089c"
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@0089c",
+        "85cde046-ecc6-4db0-a849-5e8ab43f4b08@9b633"
       ],
       "materials": [
         "85cde046-ecc6-4db0-a849-5e8ab43f4b08@5fd7e",

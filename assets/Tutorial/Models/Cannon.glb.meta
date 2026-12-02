@@ -7,22 +7,6 @@
     "__original-animation-0.bin"
   ],
   "subMetas": {
-    "29867": {
-      "importer": "gltf-material",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@29867",
-      "displayName": "",
-      "id": "29867",
-      "name": "_PlasticColor02.material",
-      "userData": {
-        "gltfIndex": 3
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "30732": {
       "importer": "gltf-skeleton",
       "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@30732",
@@ -31,29 +15,11 @@
       "name": "UnnamedSkeleton-0.skeleton",
       "userData": {
         "gltfIndex": 0,
-        "jointsLength": 10
+        "jointsLength": 8
       },
       "ver": "1.0.1",
       "imported": true,
       "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "74480": {
-      "importer": "gltf-mesh",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@74480",
-      "displayName": "",
-      "id": "74480",
-      "name": "3D_CannonSimple_MESH.mesh",
-      "userData": {
-        "gltfIndex": 0,
-        "triangleCount": 7295
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
         ".json"
       ],
       "subMetas": {}
@@ -78,14 +44,50 @@
       ],
       "subMetas": {}
     },
-    "af1e4": {
+    "ea065": {
       "importer": "gltf-mesh",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@af1e4",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@ea065",
       "displayName": "",
-      "id": "af1e4",
-      "name": "ShadowPlane.mesh",
+      "id": "ea065",
+      "name": "3D_CannonStronger_MESH.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 4998
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1aea9": {
+      "importer": "gltf-mesh",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@1aea9",
+      "displayName": "",
+      "id": "1aea9",
+      "name": "3D_CannonStronger_Wheels_MESH.mesh",
       "userData": {
         "gltfIndex": 1,
+        "triangleCount": 832
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "00098": {
+      "importer": "gltf-mesh",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@00098",
+      "displayName": "",
+      "id": "00098",
+      "name": "Shadow.mesh",
+      "userData": {
+        "gltfIndex": 2,
         "triangleCount": 2
       },
       "ver": "1.1.1",
@@ -96,19 +98,19 @@
       ],
       "subMetas": {}
     },
-    "110fb": {
+    "abc2c": {
       "importer": "gltf-animation",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@110fb",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@abc2c",
       "displayName": "",
-      "id": "110fb",
-      "name": "PVP Cannon - Single Shot - Shoot Mob.animation",
+      "id": "abc2c",
+      "name": "PVP Cannon - Big Bertha - Shoot Mob.animation",
       "userData": {
         "gltfIndex": 0,
-        "wrapMode": 2,
+        "wrapMode": 1,
         "sample": 30,
         "span": {
           "from": 0,
-          "to": 0.5
+          "to": 0.7916666865348816
         },
         "events": []
       },
@@ -127,7 +129,7 @@
       "name": "UnnamedSkeleton-1.skeleton",
       "userData": {
         "gltfIndex": 1,
-        "jointsLength": 10
+        "jointsLength": 8
       },
       "ver": "1.0.1",
       "imported": true,
@@ -136,12 +138,89 @@
       ],
       "subMetas": {}
     },
-    "64f7e": {
-      "importer": "texture",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@64f7e",
+    "75ee4": {
+      "importer": "gltf-skeleton",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@75ee4",
       "displayName": "",
-      "id": "64f7e",
-      "name": "CannonShadow_Variant.texture",
+      "id": "75ee4",
+      "name": "UnnamedSkeleton-2.skeleton",
+      "userData": {
+        "gltfIndex": 2,
+        "jointsLength": 8
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "be3e8": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@be3e8",
+      "displayName": "",
+      "id": "be3e8",
+      "name": "Cannon blue palette.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "f2dbd": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@f2dbd",
+      "displayName": "",
+      "id": "f2dbd",
+      "name": "Cannon tread.image",
+      "userData": {
+        "gltfIndex": 2,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "d7b9f": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@d7b9f",
+      "displayName": "",
+      "id": "d7b9f",
+      "name": "Charged enamel palette.image",
+      "userData": {
+        "gltfIndex": 3,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "6ac93": {
+      "importer": "texture",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@6ac93",
+      "displayName": "",
+      "id": "6ac93",
+      "name": "CannonShadow_Variant-0.texture",
       "userData": {
         "wrapModeS": "repeat",
         "wrapModeT": "repeat",
@@ -159,14 +238,99 @@
       ],
       "subMetas": {}
     },
-    "637e5": {
-      "importer": "gltf-material",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@637e5",
+    "221a5": {
+      "importer": "texture",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@221a5",
       "displayName": "",
-      "id": "637e5",
-      "name": "3D_CannonRival_MAT.material",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ba201173-2923-4cda-a70f-1d840a374d66@be3e8"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ba201173-2923-4cda-a70f-1d840a374d66@f2dbd"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b633": {
+      "importer": "texture",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@9b633",
+      "displayName": "",
+      "id": "9b633",
+      "name": "UnnamedTexture-3.texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ba201173-2923-4cda-a70f-1d840a374d66@d7b9f"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17b59": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@17b59",
+      "displayName": "",
+      "id": "17b59",
+      "name": "Bertha blue enamel.material",
       "userData": {
         "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "076a4": {
+      "importer": "gltf-material",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@076a4",
+      "displayName": "",
+      "id": "076a4",
+      "name": "Bertha tread.material",
+      "userData": {
+        "gltfIndex": 1
       },
       "ver": "1.0.14",
       "imported": true,
@@ -182,22 +346,6 @@
       "id": "ee9de",
       "name": "ShadowMat_Variant.material",
       "userData": {
-        "gltfIndex": 1
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "2fddf": {
-      "importer": "gltf-material",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@2fddf",
-      "displayName": "",
-      "id": "2fddf",
-      "name": "_PlasticColor03.material",
-      "userData": {
         "gltfIndex": 2
       },
       "ver": "1.0.14",
@@ -207,14 +355,14 @@
       ],
       "subMetas": {}
     },
-    "2d91f": {
+    "e06c0": {
       "importer": "gltf-material",
-      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@2d91f",
+      "uuid": "ba201173-2923-4cda-a70f-1d840a374d66@e06c0",
       "displayName": "",
-      "id": "2d91f",
-      "name": "_PlasticColor01.material",
+      "id": "e06c0",
+      "name": "Charged hull.material",
       "userData": {
-        "gltfIndex": 4
+        "gltfIndex": 3
       },
       "ver": "1.0.14",
       "imported": true,
@@ -245,6 +393,18 @@
       {
         "name": "CannonShadow_Variant.png",
         "uri": "ba201173-2923-4cda-a70f-1d840a374d66@98888"
+      },
+      {
+        "name": "Cannon blue palette",
+        "uri": "ba201173-2923-4cda-a70f-1d840a374d66@be3e8"
+      },
+      {
+        "name": "Cannon tread",
+        "uri": "ba201173-2923-4cda-a70f-1d840a374d66@f2dbd"
+      },
+      {
+        "name": "Charged enamel palette",
+        "uri": "ba201173-2923-4cda-a70f-1d840a374d66@d7b9f"
       }
     ],
     "lods": {
@@ -267,22 +427,26 @@
     },
     "assetFinder": {
       "meshes": [
-        "ba201173-2923-4cda-a70f-1d840a374d66@74480",
-        "ba201173-2923-4cda-a70f-1d840a374d66@af1e4"
+        "ba201173-2923-4cda-a70f-1d840a374d66@ea065",
+        "ba201173-2923-4cda-a70f-1d840a374d66@1aea9",
+        "ba201173-2923-4cda-a70f-1d840a374d66@00098"
       ],
       "skeletons": [
         "ba201173-2923-4cda-a70f-1d840a374d66@30732",
-        "ba201173-2923-4cda-a70f-1d840a374d66@f1394"
+        "ba201173-2923-4cda-a70f-1d840a374d66@f1394",
+        "ba201173-2923-4cda-a70f-1d840a374d66@75ee4"
       ],
       "textures": [
-        "ba201173-2923-4cda-a70f-1d840a374d66@64f7e"
+        "ba201173-2923-4cda-a70f-1d840a374d66@6ac93",
+        "ba201173-2923-4cda-a70f-1d840a374d66@221a5",
+        "ba201173-2923-4cda-a70f-1d840a374d66@0089c",
+        "ba201173-2923-4cda-a70f-1d840a374d66@9b633"
       ],
       "materials": [
-        "ba201173-2923-4cda-a70f-1d840a374d66@637e5",
+        "ba201173-2923-4cda-a70f-1d840a374d66@17b59",
+        "ba201173-2923-4cda-a70f-1d840a374d66@076a4",
         "ba201173-2923-4cda-a70f-1d840a374d66@ee9de",
-        "ba201173-2923-4cda-a70f-1d840a374d66@2fddf",
-        "ba201173-2923-4cda-a70f-1d840a374d66@29867",
-        "ba201173-2923-4cda-a70f-1d840a374d66@2d91f"
+        "ba201173-2923-4cda-a70f-1d840a374d66@e06c0"
       ],
       "scenes": [
         "ba201173-2923-4cda-a70f-1d840a374d66@bddbc"
@@ -290,16 +454,16 @@
     },
     "animationImportSettings": [
       {
-        "name": "PVP Cannon - Single Shot - Shoot Mob",
-        "duration": 0.5,
+        "name": "PVP Cannon - Big Bertha - Shoot Mob",
+        "duration": 0.7916666865348816,
         "fps": 30,
         "splits": [
           {
-            "name": "PVP Cannon - Single Shot - Shoot Mob",
+            "name": "PVP Cannon - Big Bertha - Shoot Mob",
             "from": 0,
-            "to": 0.5,
-            "wrapMode": 2,
-            "previousId": "110fb"
+            "to": 0.7916666865348816,
+            "wrapMode": 1,
+            "previousId": "abc2c"
           }
         ]
       }

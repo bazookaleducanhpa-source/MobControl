@@ -1,0 +1,74 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: mech-vs
+      frag: mech-fs
+      properties:
+        armorTint: { value: [0.005, 0.055, 0.243, 1] }
+        occlusionMap: { value: white }
+        normalMap: { value: normal }
+        matcap: { value: black }
+    - vert: mech-shadow-vs
+      frag: mech-shadow-fs
+      phase: shadow-caster
+      rasterizerState: { cullMode: front }
+}%
+
+CCProgram mech-vs %{
+  precision highp float;
+  #define CC_SURFACES_USE_TANGENT_SPACE 1
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram mech-fs %{
+  precision highp float;
+  #define CC_SURFACES_USE_TANGENT_SPACE 1
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  uniform Armor { vec4 armorTint; };
+  uniform sampler2D occlusionMap;
+  uniform sampler2D normalMap;
+  uniform sampler2D matcap;
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal() {
+    vec3 detail = texture(normalMap, FSInput_texcoord).xyz - 0.5;
+    return normalize(CalculateNormalFromTangentSpace(detail, 0.82, normalize(FSInput_worldNormal),
+      normalize(FSInput_worldTangent), FSInput_mirrorNormal));
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    vec3 ao = texture(occlusionMap, FSInput_texcoord).rgb;
+    vec3 n = normalize(FSInput_worldNormal);
+    vec2 capUV = (mat3(cc_matView) * n).xy * vec2(0.49, -0.49) + 0.5;
+    vec3 cap = texture(matcap, capUV).rgb;
+    // The baked violet shadows mark the recesses between overlapping armor plates.
+    float sun = smoothstep(-0.45, 0.80, dot(n, -cc_mainLitDir.xyz));
+    vec3 base = armorTint.rgb * mix(vec3(0.14, 0.10, 0.27), vec3(0.99, 0.84, 1.02), ao * ao);
+    base *= mix(vec3(0.55, 0.47, 0.70), vec3(1.08, 1.0, 1.06), sun);
+    vec3 rim = vec3(0.014, 0.047, 0.11) * (0.55 * cap.g + cap.b) * ao.g;
+    return vec4(base * (0.78 + 0.46 * cap.r) + rim, 1.0);
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() { return vec4(1.0, armorTint.a, 0.18, 0.35); }
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%
+
+CCProgram mech-shadow-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-vs>
+  #include <shading-entries/main-functions/render-to-shadowmap/vs>
+}%
+
+CCProgram mech-shadow-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-fs>
+  #include <shading-entries/main-functions/render-to-shadowmap/fs>
+}%

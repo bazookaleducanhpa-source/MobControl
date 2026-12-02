@@ -1,0 +1,71 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: mob-vs
+      frag: mob-fs
+      properties:
+        mainColor: { value: [0.05, 0.73, 1.0, 1.0], linear: true, editor: { type: color } }
+        midColor: { value: [0.02, 0.43, 0.94, 1.0], linear: true, editor: { type: color } }
+        darkColor: { value: [0.05, 0.22, 0.70, 1.0], linear: true, editor: { type: color } }
+        edgeColor: { value: [0.1, 0.76, 1.0, 1.0], linear: true, editor: { type: color } }
+        colorGain: { value: [1, 1, 1, 1] }
+        matcap: { value: black }
+    - vert: mob-shadow-vs
+      frag: mob-shadow-fs
+      phase: shadow-caster
+      rasterizerState: { cullMode: front }
+}%
+
+CCProgram mob-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram mob-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  uniform MobColors {
+    vec4 mainColor;
+    vec4 midColor;
+    vec4 darkColor;
+    vec4 edgeColor;
+    vec4 colorGain;
+  };
+  uniform sampler2D matcap;
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    vec3 worldNormal = normalize(FSInput_worldNormal);
+    float nl = dot(worldNormal, -cc_mainLitDir.xyz);
+    vec3 viewNormal = mat3(cc_matView) * worldNormal;
+    vec3 mask = texture(matcap, clamp(viewNormal.xy * vec2(0.49, -0.49) + 0.5, 0.01, 0.99)).rgb;
+    // The game's matcap stores the face light and the two rim lobes in separate channels.
+    vec3 diffuse = mix(darkColor.rgb, midColor.rgb, smoothstep(-0.80, 0.16, nl));
+    diffuse = mix(diffuse, mainColor.rgb, smoothstep(0.08, 0.89, nl));
+    vec3 rim = edgeColor.rgb * (0.13 * mask.g + 0.21 * mask.b);
+    return vec4((diffuse * (0.96 + 0.23 * mask.r) + rim) * colorGain.rgb, mainColor.a);
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() { return vec4(1.0, 0.78, 0.0, 0.16); }
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%
+
+CCProgram mob-shadow-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-vs>
+  #include <shading-entries/main-functions/render-to-shadowmap/vs>
+}%
+
+CCProgram mob-shadow-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/render-to-shadowmap>
+  #include <surfaces/includes/common-fs>
+  #include <shading-entries/main-functions/render-to-shadowmap/fs>
+}%

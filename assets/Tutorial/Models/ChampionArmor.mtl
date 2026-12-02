@@ -1,0 +1,16 @@
+{
+  "__type__": "cc.Material",
+  "_name": "ChampionArmor",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": { "__uuid__": "965c71dc-09b0-4ebd-8290-3b7c223b1254", "__expectedType__": "cc.EffectAsset" },
+  "_techIdx": 0,
+  "_defines": [{}],
+  "_states": [{}],
+  "_props": [{
+    "occlusionMap": { "__uuid__": "8831938e-e19a-4abf-946b-45cdf717044e@6c48a", "__expectedType__": "cc.Texture2D" },
+    "normalMap": { "__uuid__": "2606506d-8936-4109-a8bb-11992295d456@6c48a", "__expectedType__": "cc.Texture2D" },
+    "matcap": { "__uuid__": "a3f2d91b-99f9-44b1-bc4e-f4ac16a3afca@6c48a", "__expectedType__": "cc.Texture2D" }
+  }]
+}

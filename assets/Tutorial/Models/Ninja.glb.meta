@@ -1,0 +1,275 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin"
+  ],
+  "subMetas": {
+    "64039": {
+      "importer": "gltf-mesh",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@64039",
+      "displayName": "",
+      "id": "64039",
+      "name": "3D_NewMob_Ninja_MESH.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3532
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "62a8b": {
+      "importer": "gltf-animation",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@62a8b",
+      "displayName": "",
+      "id": "62a8b",
+      "name": "NinjaRun.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.47999998927116394
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "97ebe": {
+      "importer": "gltf-animation",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@97ebe",
+      "displayName": "",
+      "id": "97ebe",
+      "name": "NinjaStrike.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.550000011920929
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 51
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71dfe": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@71dfe",
+      "displayName": "",
+      "id": "71dfe",
+      "name": "3D_Mob_Armory_NM_TEX.png.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "1ec0e": {
+      "importer": "texture",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@1ec0e",
+      "displayName": "",
+      "id": "1ec0e",
+      "name": "3D_Mob_Armory_NM_TEX.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@71dfe"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7b11d": {
+      "importer": "gltf-material",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@7b11d",
+      "displayName": "",
+      "id": "7b11d",
+      "name": "3D_Mob_MAT.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c5f15": {
+      "importer": "gltf-material",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@c5f15",
+      "displayName": "",
+      "id": "c5f15",
+      "name": "NinjaEyes.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2b014": {
+      "importer": "gltf-material",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@2b014",
+      "displayName": "",
+      "id": "2b014",
+      "name": "NinjaCoral.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "99ee2": {
+      "importer": "gltf-scene",
+      "uuid": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@99ee2",
+      "displayName": "",
+      "id": "99ee2",
+      "name": "Ninja.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "3D_Mob_Armory_NM_TEX.png",
+        "uri": "ed08d5f5-d171-48ad-bec7-833e94c26ccb@71dfe"
+      }
+    ],
+    "animationImportSettings": [
+      {
+        "name": "NinjaRun",
+        "duration": 0.47999998927116394,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "NinjaRun",
+            "from": 0,
+            "to": 0.47999998927116394,
+            "wrapMode": 2,
+            "previousId": "62a8b"
+          }
+        ]
+      },
+      {
+        "name": "NinjaStrike",
+        "duration": 0.550000011920929,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "NinjaStrike",
+            "from": 0,
+            "to": 0.550000011920929,
+            "wrapMode": 2,
+            "previousId": "97ebe"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@64039"
+      ],
+      "skeletons": [
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@438fe"
+      ],
+      "textures": [
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@1ec0e"
+      ],
+      "materials": [
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@7b11d",
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@c5f15",
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@2b014"
+      ],
+      "scenes": [
+        "ed08d5f5-d171-48ad-bec7-833e94c26ccb@99ee2"
+      ]
+    }
+  }
+}

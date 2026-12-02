@@ -1,0 +1,51 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: sand-vs
+      frag: sand-fs
+      properties:
+        sandTile: { value: white }
+        sandNormal: { value: normal }
+}%
+
+CCProgram sand-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram sand-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  uniform sampler2D sandTile;
+  uniform sampler2D sandNormal;
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    vec3 grain = SRGBToLinear(texture(sandTile, FSInput_texcoord).rgb);
+    float shore = smoothstep(3.0, 5.45, abs(FSInput_worldPos.x) + 0.26 * sin(FSInput_worldPos.z));
+    vec3 tint = mix(vec3(1.18, .84, .55), vec3(1.08, .62, .40), shore);
+    return vec4(grain * tint, 1.0);
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal() {
+    vec2 slope = texture(sandNormal, FSInput_texcoord).xy * 2.0 - 1.0;
+    return normalize(FSInput_worldNormal + .075 * vec3(slope.x, 0.0, slope.y));
+  }
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() { return vec4(1.0, 1.0, 0.0, 0.0); }
+  #include <lighting-models/includes/standard>
+  #include <surfaces/data-structures/standard>
+
+  #define CC_SURFACES_LIGHTING_MODIFY_FINAL_RESULT
+  void SurfacesLightingModifyFinalResult(inout LightingResult result, in LightingIntermediateData lighting,
+                                        in SurfacesMaterialData surface, in LightingMiscData misc) {
+    // Tint the indirect light under a real caster, keeping the sunlit sand separate.
+    result.diffuseColorWithLighting *= mix(vec3(.87, .54, .73), vec3(1.0), result.shadow);
+  }
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%

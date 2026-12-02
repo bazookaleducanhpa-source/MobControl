@@ -1,0 +1,63 @@
+{
+  "__type__": "cc.Material",
+  "_name": "NormieBlue",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "d3443edc-50dc-4543-8ffc-71416ee8f613",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_INSTANCING": true
+    }
+  ],
+  "_states": [
+    {}
+  ],
+  "_props": [
+    {
+      "mainColor": {
+        "__type__": "cc.Color",
+        "r": 7,
+        "g": 146,
+        "b": 255,
+        "a": 255
+      },
+      "midColor": {
+        "__type__": "cc.Color",
+        "r": 4,
+        "g": 90,
+        "b": 247,
+        "a": 255
+      },
+      "darkColor": {
+        "__type__": "cc.Color",
+        "r": 15,
+        "g": 43,
+        "b": 165,
+        "a": 255
+      },
+      "edgeColor": {
+        "__type__": "cc.Color",
+        "r": 5,
+        "g": 149,
+        "b": 255,
+        "a": 255
+      },
+      "matcap": {
+        "__uuid__": "39340399-e5ed-49c7-b678-c741cf2d1ff1@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "colorGain": {
+        "__type__": "cc.Vec4",
+        "x": 1,
+        "y": 1,
+        "z": 1.48,
+        "w": 1
+      }
+    }
+  ]
+}

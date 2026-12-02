@@ -4,7 +4,8 @@
   "imported": true,
   "uuid": "398e46b7-a4a0-49d2-b817-990e9ef2b564",
   "files": [
-    "__original-animation-0.bin"
+    "__original-animation-0.bin",
+    "__original-animation-1.bin"
   ],
   "subMetas": {
     "56567": {
@@ -56,6 +57,29 @@
         "span": {
           "from": 0,
           "to": 0.47999998927116394
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "24d82": {
+      "importer": "gltf-animation",
+      "uuid": "398e46b7-a4a0-49d2-b817-990e9ef2b564@24d82",
+      "displayName": "",
+      "id": "24d82",
+      "name": "NormieStrike.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.6800000071525574
         },
         "events": []
       },
@@ -313,6 +337,20 @@
             "to": 0.47999998927116394,
             "wrapMode": 2,
             "previousId": "3d883"
+          }
+        ]
+      },
+      {
+        "name": "NormieStrike",
+        "duration": 0.6800000071525574,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "NormieStrike",
+            "from": 0,
+            "to": 0.6800000071525574,
+            "wrapMode": 2,
+            "previousId": "24d82"
           }
         ]
       }

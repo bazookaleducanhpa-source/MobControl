@@ -1,0 +1,387 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin",
+    "__original-animation-2.bin",
+    "__original-animation-3.bin"
+  ],
+  "subMetas": {
+    "e2ad6": {
+      "importer": "gltf-mesh",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@e2ad6",
+      "displayName": "",
+      "id": "e2ad6",
+      "name": "3D_ChampionMech.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 6504
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2d08a": {
+      "importer": "gltf-mesh",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@2d08a",
+      "displayName": "",
+      "id": "2d08a",
+      "name": "3D_ChampionMech_Antenna.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 208
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3f4d4": {
+      "importer": "gltf-animation",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@3f4d4",
+      "displayName": "",
+      "id": "3f4d4",
+      "name": "ChampionMechIdle.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.3333333432674408
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "0aed7": {
+      "importer": "gltf-animation",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@0aed7",
+      "displayName": "",
+      "id": "0aed7",
+      "name": "ChampionMechAttack.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5833333134651184
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "c9d01": {
+      "importer": "gltf-animation",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@c9d01",
+      "displayName": "",
+      "id": "c9d01",
+      "name": "ChampionMechRun.animation",
+      "userData": {
+        "gltfIndex": 2,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.375
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "954cc": {
+      "importer": "gltf-animation",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@954cc",
+      "displayName": "",
+      "id": "954cc",
+      "name": "ChampionMechDeath.animation",
+      "userData": {
+        "gltfIndex": 3,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5833333134651184
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 19
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f179f": {
+      "importer": "gltf-embeded-image",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@f179f",
+      "displayName": "",
+      "id": "f179f",
+      "name": "3D_ChampionMech_TEXNM.png.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "ebafb": {
+      "importer": "texture",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@ebafb",
+      "displayName": "",
+      "id": "ebafb",
+      "name": "3D_ChampionMech_TEXNM.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "caa95ed8-0b04-483e-88db-8f1b0ae491db@f179f"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "eb3fb": {
+      "importer": "gltf-material",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@eb3fb",
+      "displayName": "",
+      "id": "eb3fb",
+      "name": "Amber armor.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8456a": {
+      "importer": "gltf-material",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@8456a",
+      "displayName": "",
+      "id": "8456a",
+      "name": "Navy armor.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f7cf0": {
+      "importer": "gltf-material",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@f7cf0",
+      "displayName": "",
+      "id": "f7cf0",
+      "name": "Frosted alloy.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "24b4c": {
+      "importer": "gltf-material",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@24b4c",
+      "displayName": "",
+      "id": "24b4c",
+      "name": "Visor.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfaf0": {
+      "importer": "gltf-scene",
+      "uuid": "caa95ed8-0b04-483e-88db-8f1b0ae491db@bfaf0",
+      "displayName": "",
+      "id": "bfaf0",
+      "name": "ChampionMech.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "3D_ChampionMech_TEXNM.png",
+        "uri": "caa95ed8-0b04-483e-88db-8f1b0ae491db@f179f"
+      }
+    ],
+    "animationImportSettings": [
+      {
+        "name": "ChampionMechIdle",
+        "duration": 0.3333333432674408,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ChampionMechIdle",
+            "from": 0,
+            "to": 0.3333333432674408,
+            "wrapMode": 2,
+            "previousId": "3f4d4"
+          }
+        ]
+      },
+      {
+        "name": "ChampionMechAttack",
+        "duration": 0.5833333134651184,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ChampionMechAttack",
+            "from": 0,
+            "to": 0.5833333134651184,
+            "wrapMode": 2,
+            "previousId": "0aed7"
+          }
+        ]
+      },
+      {
+        "name": "ChampionMechRun",
+        "duration": 0.375,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ChampionMechRun",
+            "from": 0,
+            "to": 0.375,
+            "wrapMode": 2,
+            "previousId": "c9d01"
+          }
+        ]
+      },
+      {
+        "name": "ChampionMechDeath",
+        "duration": 0.5833333134651184,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "ChampionMechDeath",
+            "from": 0,
+            "to": 0.5833333134651184,
+            "wrapMode": 2,
+            "previousId": "954cc"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@e2ad6",
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@2d08a"
+      ],
+      "skeletons": [
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@438fe"
+      ],
+      "textures": [
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@ebafb"
+      ],
+      "materials": [
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@eb3fb",
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@8456a",
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@f7cf0",
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@24b4c"
+      ],
+      "scenes": [
+        "caa95ed8-0b04-483e-88db-8f1b0ae491db@bfaf0"
+      ]
+    }
+  }
+}

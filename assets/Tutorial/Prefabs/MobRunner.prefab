@@ -25,11 +25,14 @@
     "_active": true,
     "_components": [
       {
-        "__id__": 11
+        "__id__": 10
+      },
+      {
+        "__id__": 12
       }
     ],
     "_prefab": {
-      "__id__": 10
+      "__id__": 14
     },
     "_lpos": {
       "__type__": "cc.Vec3",
@@ -173,22 +176,6 @@
     }
   },
   {
-    "__type__": "cc.PrefabInfo",
-    "root": {
-      "__id__": 1
-    },
-    "asset": {
-      "__id__": 0
-    },
-    "fileId": "d2BU/I98NCl5Ajze68EZUN",
-    "targetOverrides": null,
-    "nestedPrefabInstanceRoots": [
-      {
-        "__id__": 2
-      }
-    ]
-  },
-  {
     "__type__": "77cbdcO3w9DF6hxNnwB8VJS",
     "_name": "",
     "_objFlags": 0,
@@ -198,15 +185,74 @@
     },
     "_enabled": true,
     "__prefab": {
-      "__id__": 12
+      "__id__": 11
     },
     "visual": {
       "__id__": 2
     },
+    "bodyFinish": {
+      "__uuid__": "f60e0590-a4af-406b-b0ef-3fb53886d211",
+      "__expectedType__": "cc.Material"
+    },
+    "runSpeed": 2,
+    "enemyRunSpeed": 1.85,
+    "enemyColor": {
+      "__type__": "cc.Color",
+      "r": 243,
+      "g": 83,
+      "b": 100,
+      "a": 255
+    },
+    "impactHold": 0.045,
+    "burstDuration": 0.2,
     "_id": ""
   },
   {
     "__type__": "cc.CompPrefabInfo",
     "fileId": "3Ff9W4VLTeq0XjeV0/jZ1w"
+  },
+  {
+    "__type__": "cc.SphereCollider",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 1
+    },
+    "_enabled": false,
+    "__prefab": {
+      "__id__": 13
+    },
+    "_material": null,
+    "_isTrigger": true,
+    "_center": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0.23,
+      "z": 0
+    },
+    "_radius": 0.235,
+    "_id": ""
+  },
+  {
+    "__type__": "cc.CompPrefabInfo",
+    "fileId": "y/RyTP6TQeu8MqEQ48vuUA"
+  },
+  {
+    "__type__": "cc.PrefabInfo",
+    "root": {
+      "__id__": 1
+    },
+    "asset": {
+      "__id__": 0
+    },
+    "fileId": "d2BU/I98NCl5Ajze68EZUN",
+    "instance": null,
+    "targetOverrides": null,
+    "nestedPrefabInstanceRoots": [
+      {
+        "__id__": 2
+      }
+    ]
   }
 ]

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.Material",
+  "_name": "BeachSand",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "d65bb24e-f078-41cd-a870-28008575ef10",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {}
+  ],
+  "_states": [
+    {}
+  ],
+  "_props": [
+    {
+      "sandTile": {
+        "__uuid__": "637cf558-ff2a-47d3-8ec2-af4384a8b665@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "sandNormal": {
+        "__uuid__": "e62a09c7-038c-482f-ba25-910455f675d3@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
+    }
+  ]
+}
