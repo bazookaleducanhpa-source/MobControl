@@ -1,4 +1,4 @@
-import { Camera, Material, Mesh, MeshRenderer, Node, Texture2D, utils, Vec3 } from 'cc';
+import { Camera, Color, Material, Mesh, MeshRenderer, Node, SphereLight, Texture2D, utils, Vec3 } from 'cc';
 
 export class MuzzleBlast {
     private readonly root = new Node('MuzzleBlast');
@@ -10,9 +10,17 @@ export class MuzzleBlast {
     private readonly embers: { node: Node; angle: number; reach: number }[] = [];
     private elapsed = Infinity;
     private strength = 1;
+    private light: SphereLight | null = null;
 
-    constructor(muzzle: Node, private readonly camera: Camera, atlas: Texture2D) {
+    constructor(muzzle: Node, private readonly camera: Camera, atlas: Texture2D, lightNearby = false) {
         this.root.setParent(muzzle.scene);
+        if (lightNearby) {
+            this.light = this.root.addComponent(SphereLight);
+            this.light.color = new Color(255, 207, 126);
+            this.light.range = 1.85;
+            this.light.size = 0.18;
+            this.light.enabled = false;
+        }
         this.root.setWorldPosition(muzzle.worldPosition);
         this.root.setWorldRotation(camera.node.worldRotation);
         // Submit both materials on the first frame while the effect is subpixel.
@@ -88,6 +96,11 @@ export class MuzzleBlast {
     update(dt: number) {
         if (!Number.isFinite(this.elapsed)) return;
         this.elapsed += dt;
+        if (this.light) {
+            const pulse = Math.max(0, 1 - this.elapsed / 0.095);
+            this.light.enabled = pulse > 0;
+            if (pulse > 0) this.light.luminance = 4800 * pulse * pulse * this.strength;
+        }
         const t = this.elapsed / (.24 + .07 * (this.strength - 1));
         if (t >= 1) {
             this.stop();

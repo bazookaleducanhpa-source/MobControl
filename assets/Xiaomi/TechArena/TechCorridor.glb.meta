@@ -1,0 +1,178 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc",
+  "files": [],
+  "subMetas": {
+    "65753": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@65753",
+      "displayName": "",
+      "id": "65753",
+      "name": "Steel.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bb7c1": {
+      "importer": "gltf-mesh",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@bb7c1",
+      "displayName": "",
+      "id": "bb7c1",
+      "name": "TechCorridor.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6500f": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@6500f",
+      "displayName": "",
+      "id": "6500f",
+      "name": "Shadow.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bb3af": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@bb3af",
+      "displayName": "",
+      "id": "bb3af",
+      "name": "Armor.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b690b": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@b690b",
+      "displayName": "",
+      "id": "b690b",
+      "name": "Gunmetal.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4fc6f": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@4fc6f",
+      "displayName": "",
+      "id": "4fc6f",
+      "name": "Signal blue.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "4d00b": {
+      "importer": "gltf-material",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@4d00b",
+      "displayName": "",
+      "id": "4d00b",
+      "name": "Rail.material",
+      "userData": {
+        "gltfIndex": 5
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8a6b5": {
+      "importer": "gltf-scene",
+      "uuid": "38305a6c-0038-4e8f-bd20-0fe9da068ecc@8a6b5",
+      "displayName": "",
+      "id": "8a6b5",
+      "name": "TechCorridor.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@bb7c1"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@6500f",
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@bb3af",
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@b690b",
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@4fc6f",
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@65753",
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@4d00b"
+      ],
+      "scenes": [
+        "38305a6c-0038-4e8f-bd20-0fe9da068ecc@8a6b5"
+      ]
+    }
+  }
+}

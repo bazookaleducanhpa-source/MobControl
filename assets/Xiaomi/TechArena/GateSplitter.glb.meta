@@ -1,0 +1,110 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "f3dd741e-4215-45b5-a729-d20daf080682",
+  "files": [],
+  "subMetas": {
+    "65753": {
+      "importer": "gltf-material",
+      "uuid": "f3dd741e-4215-45b5-a729-d20daf080682@65753",
+      "displayName": "",
+      "id": "65753",
+      "name": "Steel.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "16fc0": {
+      "importer": "gltf-mesh",
+      "uuid": "f3dd741e-4215-45b5-a729-d20daf080682@16fc0",
+      "displayName": "",
+      "id": "16fc0",
+      "name": "GateSplitter.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "087e2": {
+      "importer": "gltf-material",
+      "uuid": "f3dd741e-4215-45b5-a729-d20daf080682@087e2",
+      "displayName": "",
+      "id": "087e2",
+      "name": "Edge.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8e94d": {
+      "importer": "gltf-scene",
+      "uuid": "f3dd741e-4215-45b5-a729-d20daf080682@8e94d",
+      "displayName": "",
+      "id": "8e94d",
+      "name": "GateSplitter.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "f3dd741e-4215-45b5-a729-d20daf080682@16fc0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "f3dd741e-4215-45b5-a729-d20daf080682@65753",
+        "f3dd741e-4215-45b5-a729-d20daf080682@087e2"
+      ],
+      "scenes": [
+        "f3dd741e-4215-45b5-a729-d20daf080682@8e94d"
+      ]
+    }
+  }
+}

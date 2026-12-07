@@ -6,6 +6,7 @@ import { MobStride } from './MobStride';
 import { MuzzleBlast } from './MuzzleBlast';
 import { ChampionThrusters } from './ChampionThrusters';
 import { CannonSwipeHint } from './CannonSwipeHint';
+import { AudioClip, AudioSource } from 'cc';
 
 const { ccclass, property } = _decorator;
 const shootClip = 'PVP Cannon - Big Bertha - Shoot Mob';
@@ -123,6 +124,50 @@ function spaceFormation<T extends MovingMob>(formation: Set<T>, direction: numbe
 
 @ccclass('CannonShot')
 export class CannonShot extends Component {
+    @property(Node) currentMap: Node | null = null;
+    @property(Node) nextMap: Node | null = null;
+    @property([Node]) clearGroups: Node[] = [];
+    @property([TutorialLane]) nextLanes: TutorialLane[] = [];
+    @property([Node]) nextDividers: Node[] = [];
+    @property(Node) nextEntry: Node | null = null;
+    @property(Node) nextExit: Node | null = null;
+    @property(Node) nextSplitter: Node | null = null;
+    @property(Node) splitter: Node | null = null;
+    @property(Node) portalEntry: Node | null = null;
+    @property(Node) portalExit: Node | null = null;
+    @property({ min: 1 }) towerDamage = 1;
+    @property muzzleLighting = false;
+    private portalAngle = 0;
+    @property(AudioClip) battleMusic: AudioClip | null = null;
+    @property([AudioClip]) shotSounds: AudioClip[] = [];
+    @property([AudioClip]) gateSounds: AudioClip[] = [];
+    @property([AudioClip]) impactSounds: AudioClip[] = [];
+    @property(AudioClip) chargedSound: AudioClip | null = null;
+    @property(AudioClip) defeatSound: AudioClip | null = null;
+    private musicSource: AudioSource | null = null;
+    private effectsSource: AudioSource | null = null;
+    private readonly soundTimes = new Map<string, number>();
+
+    private playSound(group: string, clips: AudioClip[], volume: number, interval = 0) {
+        if (!clips.length) return;
+        const now = Date.now() / 1000;
+        if (now - (this.soundTimes.get(group) ?? -Infinity) < interval) return;
+        this.soundTimes.set(group, now);
+        this.effectsSource ??= this.node.addComponent(AudioSource);
+        this.effectsSource.playOneShot(clips[Math.floor(Math.random() * clips.length)], volume);
+    }
+
+    private startMusic() {
+        if (!this.battleMusic) return;
+        if (!this.musicSource) {
+            this.musicSource = this.node.addComponent(AudioSource);
+            this.musicSource.clip = this.battleMusic;
+            this.musicSource.loop = true;
+            this.musicSource.volume = 0.22;
+        }
+        if (!this.musicSource.playing) this.musicSource.play();
+    }
+
     @property(Node)
     aimRoot: Node | null = null;
 
@@ -246,7 +291,7 @@ export class CannonShot extends Component {
         this.createRageGauge();
         this.createEffectMeshes();
         if (this.muzzle && this.worldCamera && this.muzzleFlashAtlas) {
-            this.muzzleBlast = new MuzzleBlast(this.muzzle, this.worldCamera, this.muzzleFlashAtlas);
+            this.muzzleBlast = new MuzzleBlast(this.muzzle, this.worldCamera, this.muzzleFlashAtlas, this.muzzleLighting);
         }
         const bounds = hull?.model?.worldBounds;
         if (bounds) {
@@ -261,6 +306,12 @@ export class CannonShot extends Component {
             this.readyChampion?.node.setScale(0.001, 0.001, 0.001);
         }
         director.once(Director.EVENT_AFTER_DRAW, this.finishWarmup, this);
+        this.bindLanes();
+    }
+
+    private bindLanes() {
+        this.blocks.clear();
+        this.standing.clear();
         if (!this.lanes.length) {
             const lane = new TutorialLane();
             lane.gate = this.gate;
@@ -296,6 +347,7 @@ export class CannonShot extends Component {
     }
 
     onDisable() {
+        this.musicSource?.stop();
         this.swipeHint?.destroy();
         this.swipeHint = null;
         input.off(Input.EventType.TOUCH_START, this.beginFire, this);
@@ -352,6 +404,7 @@ export class CannonShot extends Component {
     }
 
     beginFire(event: EventTouch) {
+        this.startMusic();
         if (this.charged && this.touchesGauge(event)) {
             this.summonIfCharged();
             return;
@@ -413,6 +466,7 @@ export class CannonShot extends Component {
     }
 
     private playShot(position: Readonly<Vec3>, champion: boolean) {
+        this.playSound('shot', this.shotSounds, champion ? 0.7 : 0.45, 0.045);
         this.firingAnimation?.play(shootClip);
         this.muzzleBlast?.emit(position, champion);
         const scene = this.node.scene;
@@ -502,14 +556,8 @@ export class CannonShot extends Component {
         fill.setScale(0.21, 1.2 * this.rage, 0.028);
         if (full !== this.charged) {
             this.charged = full;
-            const enamel = full ? this.chargedHull : this.blueHull;
-            if (this.hullFinish && enamel) {
-                // Both finishes use the same UVs and can share the hull's compiled shader.
-                for (const property of ['mainTexture', 'metallic', 'roughness']) {
-                    const value = enamel.getProperty(property);
-                    if (typeof value === 'number' || value instanceof Texture2D) this.hullFinish.setProperty(property, value);
-                }
-            }
+            if (full && this.chargedSound) this.playSound('charged', [this.chargedSound], 0.65);
+            this.applyHullFinish(full ? this.chargedHull : this.blueHull);
             fill.getComponent(MeshRenderer)?.setSharedMaterial(this.rageMaterials[full ? 3 : 2], 0);
         }
         if (full) {
@@ -518,6 +566,14 @@ export class CannonShot extends Component {
             for (let i = 0; i < this.goldRays.length; i++) {
                 this.goldRays[i].setScale(0.055, 0.30 + 0.21 * (i % 2 ? pulse : 1 - pulse), 1);
             }
+        }
+    }
+
+    private applyHullFinish(enamel: Material | null) {
+        if (!this.hullFinish || !enamel) return;
+        for (const property of ['mainTexture', 'metallic', 'roughness']) {
+            const value = enamel.getProperty(property);
+            if (typeof value === 'number' || value instanceof Texture2D) this.hullFinish.setProperty(property, value);
         }
     }
 
@@ -664,6 +720,11 @@ export class CannonShot extends Component {
     }
 
     update(dt: number) {
+        if (this.portalEntry && this.portalExit) {
+            this.portalAngle = (this.portalAngle + 130 * dt) % 360;
+            this.portalEntry.setRotationFromEuler(0, this.portalAngle, 0);
+            this.portalExit.setRotationFromEuler(0, -this.portalAngle, 0);
+        }
         const mount = this.aimRoot ?? this.node;
         this.swipeHint?.update(dt, mount.worldPosition, this.cannonCenter, this.cannonHalfSize);
         this.muzzleBlast?.update(dt);
@@ -708,7 +769,11 @@ export class CannonShot extends Component {
     }
 
     private advance(dt: number, from: number, to: number) {
-        for (const block of this.blocks) if (block.enabledInHierarchy) block.advance(dt);
+        for (const block of this.blocks) if (block.enabledInHierarchy) {
+            block.advance(dt);
+            if (!this.pushFormation(block, false)) block.rebound(dt);
+            else this.pushFormation(block, true);
+        }
         const mount = (this.aimRoot ?? this.node).worldPosition;
         const finish = mount.z + this.cannonCenter.z;
         for (const enemy of spaceFormation(this.enemies, 1)) {
@@ -812,10 +877,19 @@ export class CannonShot extends Component {
                 mob.setPosition(oldX, mob.position.y, oldZ);
                 continue;
             } else if (hitTower) {
-                if (hitTower.takeHit(runner.champion ? 12 : 1)) this.standing.delete(hitTower);
+                if (hitTower.takeHit(this.towerDamage * (runner.champion ? 12 : 1))) this.standing.delete(hitTower);
                 this.clashSparks(mob);
             } else {
                 this.crossGates(runner, oldX, oldZ, from, to);
+                if (this.portalEntry && this.portalExit) {
+                    const entry = this.portalEntry.worldPosition;
+                    const p = mob.position;
+                    if ((p.x - entry.x) ** 2 + (p.z - entry.z) ** 2 < 0.42) {
+                        const exit = this.portalExit.worldPosition;
+                        mob.setPosition(exit.x + p.x - entry.x, 0.35, exit.z - 0.35);
+                        runner.stride?.flash();
+                    }
+                }
                 continue;
             }
             this.players.delete(runner);
@@ -882,6 +956,35 @@ export class CannonShot extends Component {
 
     private finishMatch(won: boolean) {
         this.enabled = false;
+        if (won && this.nextMap && this.currentMap) {
+            const previous = this.currentMap;
+            const next = this.nextMap;
+            this.nextMap = null;
+            for (const group of this.clearGroups) group.active = false;
+            next.active = true;
+            const distance = next.worldPosition.z - previous.worldPosition.z;
+            const mount = this.aimRoot ?? this.node;
+            const drive = (node: Node) => {
+                const end = node.position.clone();
+                end.z += distance;
+                return tween(node).to(2.8, { position: end }, { easing: 'sineInOut' });
+            };
+            if (this.worldCamera) drive(this.worldCamera.node).start();
+            drive(mount).call(() => {
+                previous.active = false;
+                this.currentMap = next;
+                this.lanes = this.nextLanes;
+                this.dividers = this.nextDividers;
+                this.splitter = this.nextSplitter;
+                this.portalEntry = this.nextEntry;
+                this.portalExit = this.nextExit;
+                this.wavesStarted = false;
+                this.bindLanes();
+                this.enabled = true;
+            }).start();
+            return;
+        }
+        if (!won && this.defeatSound) this.playSound('defeat', [this.defeatSound], 0.7);
         if (!this.resultPanel) return;
         const title = this.resultPanel.getComponent(Label) ?? this.resultPanel.getComponentInChildren(Label);
         if (title) title.string = won ? 'HOÀN THÀNH' : 'THẤT BẠI';
@@ -900,13 +1003,70 @@ export class CannonShot extends Component {
         return nearest;
     }
 
+    private readonly clearanceProbe = new Vec3();
+
+    private isClear(p: Readonly<Vec3>, radius: number) {
+        if (!this.clearOfWalls(p, radius)) return false;
+        const probe = this.clearanceProbe.set(p);
+        this.deflectSplitter(probe, radius);
+        for (const block of this.blocks) {
+            if (block.enabledInHierarchy) block.deflect(probe, radius);
+        }
+        return Math.abs(p.x - probe.x) + Math.abs(p.z - probe.z) < 0.00001;
+    }
+
+    private pushFormation(block: PushBlock, apply: boolean) {
+        for (const group of [this.players, this.enemies]) {
+            for (const mob of group) {
+                const p = mob.node.position;
+                const next = this.nextPosition.set(p);
+                block.deflect(next, mob.radius);
+                if (next.x === p.x && next.z === p.z) continue;
+                if (!this.isClear(next, mob.radius)) return false;
+                if (apply) mob.node.setPosition(next);
+            }
+        }
+        return true;
+    }
+
+    private clearOfWalls(p: Readonly<Vec3>, radius: number) {
+        if (Math.abs(p.x) > 4 - radius) return false;
+        for (const divider of this.dividers) {
+            const c = divider.worldPosition, size = divider.worldScale;
+            if (Math.abs(p.x - c.x) < size.x / 2 + radius - 0.00001 &&
+                Math.abs(p.z - c.z) < size.z / 2 + radius - 0.00001) return false;
+        }
+        return true;
+    }
+
+    private deflectSplitter(p: Vec3, radius: number) {
+        if (!this.splitter) return;
+        const origin = this.splitter.worldPosition;
+        for (const side of [-1, 1]) {
+            const dx = side * 1.70, dz = -1.20;
+            const x = p.x - origin.x, z = p.z - origin.z - 0.32;
+            const t = Math.max(0, Math.min(1, (x * dx + z * dz) / (dx * dx + dz * dz)));
+            const nx = x - t * dx, nz = z - t * dz;
+            const distance = Math.hypot(nx, nz);
+            const clearance = radius + 0.21;
+            if (distance < clearance && distance > 0.000001) {
+                p.x += nx * (clearance / distance - 1);
+                p.z += nz * (clearance / distance - 1);
+            }
+        }
+    }
+
     private walk(mob: MovingMob, lateral: number, z: number, dt: number) {
         this.nextPosition.set(mob.steer(lateral, dt), 0, z);
+        this.deflectSplitter(this.nextPosition, mob.radius);
         for (const divider of this.dividers) this.skirt(divider, mob, dt);
         for (const block of this.blocks) {
-            if (block.enabledInHierarchy) this.skirt(block.node, mob, dt);
+            if (!block.enabledInHierarchy) continue;
+            if (block.hingeRadius) block.deflectAtHinge(this.nextPosition, mob.radius);
+            else this.skirt(block.node, mob, dt);
         }
-        this.nextPosition.x = Math.max(-3.8, Math.min(3.8, this.nextPosition.x));
+        this.nextPosition.x = Math.max(-4 + mob.radius, Math.min(4 - mob.radius, this.nextPosition.x));
+        if (!this.isClear(this.nextPosition, mob.radius)) this.nextPosition.set(mob.node.position);
         return this.nextPosition;
     }
 
@@ -923,7 +1083,7 @@ export class CannonShot extends Component {
         const oldZ = mob.node.position.z - center.z;
         if (gap < 0 && Math.abs(oldZ) < halfDepth - 0.0001) {
             // A sliding block can carry a runner already alongside its face.
-            next.x += side * Math.min(overlap, 7 * dt);
+            next.x += side * overlap;
         } else {
             const stride = (1 - Math.max(0, gap) / 0.9) * 3.6 * dt;
             next.x += side * Math.min(overlap, stride);
@@ -949,6 +1109,7 @@ export class CannonShot extends Component {
             if (Math.abs(oldX + (p.x - oldX) * fraction - centerX) > halfWidth) continue;
 
             runner.crossed.add(gate);
+            this.playSound('gate', this.gateSounds, 0.28, 0.08);
             lane.gateSettings?.pulse();
             lane.pulse?.play('GateMultiply');
             if (runner.champion) continue;
@@ -959,8 +1120,17 @@ export class CannonShot extends Component {
                 const position = new Vec3(Math.max(centerX - halfWidth, Math.min(centerX + halfWidth, p.x + offset)), p.y, p.z);
                 const copy = instantiate(this.mobPrefab!);
                 copy.setParent(runner.node.parent);
+                // Spawn beside the parent only when the whole lateral path is clear.
+                const probe = this.nextPosition;
+                for (let step = 1; step <= 12; step++) {
+                    probe.set(p.x + (position.x - p.x) * step / 12, p.y, p.z);
+                    if (!this.isClear(probe, runner.radius)) {
+                        position.set(p);
+                        break;
+                    }
+                }
                 copy.setPosition(position);
-                copy.getComponent(MobStride)?.flash();
+                copy.getComponent(MobStride)?.flash(p.x - position.x);
                 this.players.add(new Runner(copy, new Set(runner.crossed)));
             }
         }
@@ -1082,6 +1252,7 @@ export class CannonShot extends Component {
     }
 
     private impact(mob: Node) {
+        if (this.enabled) this.playSound('impact', this.impactSounds, 0.28, 0.09);
         const visual = mob.getComponent(MobStride);
         if (visual) visual.burst();
         else {

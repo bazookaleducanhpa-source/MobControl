@@ -1,0 +1,48 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: deck-vs
+      frag: deck-fs
+      properties:
+        deckTile: { value: white }
+        deckNormal: { value: normal }
+}%
+
+CCProgram deck-vs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram deck-fs %{
+  precision highp float;
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  uniform sampler2D deckTile;
+  uniform sampler2D deckNormal;
+
+  // Anchor the panel pattern to the corridor in both sectors.
+  vec2 deckUV() { return FSInput_worldPos.xz / 5.7 + vec2(0.5, 0.18); }
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency() {
+    vec3 tile = SRGBToLinear(texture(deckTile, deckUV()).rgb);
+    float wall = smoothstep(2.8, 4.45, abs(FSInput_worldPos.x));
+    vec3 fill = mix(vec3(0.43, 0.53, 0.55), vec3(0.18, 0.26, 0.31), wall);
+    return vec4(tile * fill, 1.0);
+  }
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal() {
+    vec2 slope = texture(deckNormal, deckUV()).xy * 2.0 - 1.0;
+    return normalize(FSInput_worldNormal + vec3(slope.x, 0.0, slope.y) * 0.12);
+  }
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams() { return vec4(1.0, 0.84, 0.0, 0.12); }
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%

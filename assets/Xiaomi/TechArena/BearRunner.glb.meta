@@ -1,0 +1,258 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5",
+  "files": [
+    "__original-animation-0.bin",
+    "__original-animation-1.bin"
+  ],
+  "subMetas": {
+    "ee3e8": {
+      "importer": "gltf-mesh",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@ee3e8",
+      "displayName": "",
+      "id": "ee3e8",
+      "name": "3D_NewMob_Bear_MESH.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 3424
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b2880": {
+      "importer": "gltf-animation",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@b2880",
+      "displayName": "",
+      "id": "b2880",
+      "name": "BearRun.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.5
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "869f3": {
+      "importer": "gltf-animation",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@869f3",
+      "displayName": "",
+      "id": "869f3",
+      "name": "BearStrike.animation",
+      "userData": {
+        "gltfIndex": 1,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 0.36000001430511475
+        },
+        "events": []
+      },
+      "ver": "1.0.18",
+      "imported": true,
+      "files": [
+        ".bin"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 35
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "71dfe": {
+      "importer": "gltf-embeded-image",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@71dfe",
+      "displayName": "",
+      "id": "71dfe",
+      "name": "3D_Mob_Armory_NM_TEX.png.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "1ec0e": {
+      "importer": "texture",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@1ec0e",
+      "displayName": "",
+      "id": "1ec0e",
+      "name": "3D_Mob_Armory_NM_TEX.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@71dfe"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0037d": {
+      "importer": "gltf-material",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@0037d",
+      "displayName": "",
+      "id": "0037d",
+      "name": "BearBlue.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7476b": {
+      "importer": "gltf-material",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@7476b",
+      "displayName": "",
+      "id": "7476b",
+      "name": "BearEyes.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c7087": {
+      "importer": "gltf-scene",
+      "uuid": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@c7087",
+      "displayName": "",
+      "id": "c7087",
+      "name": "BearRunner.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "3D_Mob_Armory_NM_TEX.png",
+        "uri": "86b2485c-59ad-4ada-b817-9a05f72ec5a5@71dfe"
+      }
+    ],
+    "animationImportSettings": [
+      {
+        "name": "BearRun",
+        "duration": 0.5,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "BearRun",
+            "from": 0,
+            "to": 0.5,
+            "wrapMode": 2,
+            "previousId": "b2880"
+          }
+        ]
+      },
+      {
+        "name": "BearStrike",
+        "duration": 0.36000001430511475,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "BearStrike",
+            "from": 0,
+            "to": 0.36000001430511475,
+            "wrapMode": 2,
+            "previousId": "869f3"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@ee3e8"
+      ],
+      "skeletons": [
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@438fe"
+      ],
+      "textures": [
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@1ec0e"
+      ],
+      "materials": [
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@0037d",
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@7476b"
+      ],
+      "scenes": [
+        "86b2485c-59ad-4ada-b817-9a05f72ec5a5@c7087"
+      ]
+    }
+  }
+}

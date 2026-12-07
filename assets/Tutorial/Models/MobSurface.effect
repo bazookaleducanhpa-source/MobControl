@@ -9,6 +9,7 @@ CCEffect %{
         darkColor: { value: [0.05, 0.22, 0.70, 1.0], linear: true, editor: { type: color } }
         edgeColor: { value: [0.1, 0.76, 1.0, 1.0], linear: true, editor: { type: color } }
         colorGain: { value: [1, 1, 1, 1] }
+        coatResponse: { value: [0, 0, 0, 0] }
         matcap: { value: black }
     - vert: mob-shadow-vs
       frag: mob-shadow-fs
@@ -34,6 +35,7 @@ CCProgram mob-fs %{
     vec4 darkColor;
     vec4 edgeColor;
     vec4 colorGain;
+    vec4 coatResponse;
   };
   uniform sampler2D matcap;
 
@@ -47,7 +49,12 @@ CCProgram mob-fs %{
     vec3 diffuse = mix(darkColor.rgb, midColor.rgb, smoothstep(-0.80, 0.16, nl));
     diffuse = mix(diffuse, mainColor.rgb, smoothstep(0.08, 0.89, nl));
     vec3 rim = edgeColor.rgb * (0.13 * mask.g + 0.21 * mask.b);
-    return vec4((diffuse * (0.96 + 0.23 * mask.r) + rim) * colorGain.rgb, mainColor.a);
+    vec3 coat = (diffuse * (0.96 + 0.23 * mask.r) + rim) * colorGain.rgb;
+    float crown = smoothstep(0.22, 0.94, worldNormal.y) * smoothstep(-0.25, 0.7, nl);
+    coat += coatResponse.x * crown * vec3(0.015, 0.11, 0.18);
+    // A gate flash lifts the lit side first, preserving the silhouette of overlapping bodies.
+    coat = mix(coat, vec3(0.63, 0.95, 1.0), coatResponse.y * (0.32 + 0.68 * crown));
+    return vec4(coat, mainColor.a);
   }
   #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
   vec4 SurfacesFragmentModifyPBRParams() { return vec4(1.0, 0.78, 0.0, 0.16); }

@@ -1,0 +1,110 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "d7edce7e-d641-4fdd-abff-e8e4d9f7200f",
+  "files": [],
+  "subMetas": {
+    "65753": {
+      "importer": "gltf-material",
+      "uuid": "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@65753",
+      "displayName": "",
+      "id": "65753",
+      "name": "Steel.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f46a0": {
+      "importer": "gltf-mesh",
+      "uuid": "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@f46a0",
+      "displayName": "",
+      "id": "f46a0",
+      "name": "Piston.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 0
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b690b": {
+      "importer": "gltf-material",
+      "uuid": "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@b690b",
+      "displayName": "",
+      "id": "b690b",
+      "name": "Gunmetal.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "68c77": {
+      "importer": "gltf-scene",
+      "uuid": "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@68c77",
+      "displayName": "",
+      "id": "68c77",
+      "name": "Piston.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@f46a0"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@b690b",
+        "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@65753"
+      ],
+      "scenes": [
+        "d7edce7e-d641-4fdd-abff-e8e4d9f7200f@68c77"
+      ]
+    }
+  }
+}

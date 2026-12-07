@@ -1,0 +1,38 @@
+{
+  "__type__": "cc.Material",
+  "_name": "TechDeck",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "16f9833c-3afa-44ce-b7d3-dc3809d79e73",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {}
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      },
+      "depthStencilState": {}
+    }
+  ],
+  "_props": [
+    {
+      "deckTile": {
+        "__uuid__": "a59149ee-0cea-4cd4-bc6f-2aa04f1a110b@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "deckNormal": {
+        "__uuid__": "aff4f4a3-2d76-43e1-a3d4-aa4e7bc3a76f@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
+    }
+  ]
+}

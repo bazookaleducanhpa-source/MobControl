@@ -8,6 +8,8 @@ const digits = [
     [14,16,16,30,17,17,14], [31,1,2,4,8,8,8], [14,17,17,14,17,17,14],
     [14,17,17,15,1,1,14],
 ];
+const thousandsGlyph = [17,18,20,24,20,18,17];
+const commaGlyph = [0,0,0,0,0,4,8];
 
 @ccclass('EnemyBase')
 export class EnemyBase extends Component {
@@ -16,6 +18,7 @@ export class EnemyBase extends Component {
    startingHealth = 8;
 
    private hp = 0;
+   get remainingHealth() { return this.hp; }
    private numberTexture: Texture2D | null = null;
    private originalAtlas: Texture2D | null = null;
    @property({ type: CCInteger, min: 1, displayName: 'Mobs Per Spawn' })
@@ -85,7 +88,7 @@ export class EnemyBase extends Component {
            return;
        }
 
-       const value = String(this.hp);
+       const value = this.hp >= 1000 ? (this.hp / 1000).toFixed(1).replace('.', ',') + 'K' : String(this.hp);
        const width = Math.max(17, value.length * 6 + 3);
        const height = 11;
        const left = Math.floor((width - (value.length * 6 - 1)) / 2);
@@ -93,7 +96,8 @@ export class EnemyBase extends Component {
        for (let y = 0; y < height; y++) {
            for (let x = 0; x < width; x++) {
                const column = x - left;
-               const glyph = digits[Number(value[Math.floor(column / 6)])];
+               const char = value[Math.floor(column / 6)];
+               const glyph = char === 'K' ? thousandsGlyph : char === ',' ? commaGlyph : digits[Number(char)];
                const ink = column >= 0 && column % 6 < 5 && glyph && (glyph[y - 2] & (16 >> (column % 6)));
                const i = (y * width + x) * 4;
                pixels[i] = ink ? 255 : 36;
